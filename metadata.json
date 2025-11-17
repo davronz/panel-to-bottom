@@ -4,7 +4,9 @@
   "uuid": "panel-to-bottom@davron",
   "shell-version": [
     "46",
-    "47"
+    "47",
+    "48",
+    "49"
   ],
   "version": 1.1,
   "url": "https://github.com/davronz/panel-to-bottom"
